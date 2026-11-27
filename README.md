@@ -41,6 +41,7 @@ I got the idea of installing Cisco IP telephones at home after reading that they
 I started writing programs back in 1978 with my first programmable calculator from Radio Shack, an EC-4001, with 8 character LED display, 36 step program memory, powered by a bulky 9-volt battery. Over the years, I graduated to leaner and much more powerful programmables, with the HP-48GX being the model I settled on in college. Here's some of the programs which you can try now using emulators running on your iPhone or Android. Enjoy!
 
 #### Casio FX-602P Programs
+* [Finding Pi](https://github.com/yeri63/Finding-Pi) - Demonstrate multiple methods to calculate Pi.
 * [Magic 8 Ball](https://github.com/yeri63/Magic-8Ball2) - Ask a question, then press EXE to see your answer.
 * [Risk Battle Simulator](https://github.com/yeri63/Risk-Battle-Simulator2) - Automate dice throws in battle.
 * [Rock, Paper, Sissors](https://github.com/yeri63/Rock-Paper-Sissors4) - Play against the computer.
